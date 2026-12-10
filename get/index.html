@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get Fishermen's Buddy</title>
+  <meta name="description" content="Download Fishermen's Buddy for iPhone or Android." />
+  <link rel="icon" href="../images/icon.png" />
+  <script>
+    (function () {
+      var ua = navigator.userAgent || '';
+      var ios = /iPhone|iPad|iPod/i.test(ua) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      if (ios) {
+        location.replace('https://apps.apple.com/app/id6785322001');
+      } else if (/Android/i.test(ua)) {
+        location.replace('https://play.google.com/store/apps/details?id=com.fishermensbuddy.life');
+      }
+    })();
+  </script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+      background: #071827; color: #f8fbfc;
+      min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      padding: 40px 20px; text-align: center;
+    }
+    .icon { width: 96px; height: 96px; border-radius: 22px; margin-bottom: 18px; }
+    h1 { font-size: 1.8rem; margin-bottom: 8px; }
+    p { color: #a9bdc9; margin-bottom: 26px; }
+    .stores { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .store {
+      background: #fff; color: #071827; padding: 12px 22px; border-radius: 12px;
+      font-weight: 900; display: inline-flex; flex-direction: column;
+      line-height: 1.15; text-align: left; text-decoration: none; min-width: 170px;
+    }
+    .store small { font-size: 11px; font-weight: 700; letter-spacing: .04em; opacity: .75; }
+    .store b { font-size: 17px; }
+    .store.alt { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.35); }
+    .more { margin-top: 30px; font-size: 13px; }
+    .more a { color: #43d9d0; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="icon" src="../images/icon.png" alt="Fishermen's Buddy app icon" />
+    <h1>Fishermen's Buddy</h1>
+    <p>Free to download for iPhone and Android.</p>
+    <div class="stores">
+      <a class="store" href="https://apps.apple.com/app/id6785322001"><small>Download on the</small><b>App Store</b></a>
+      <a class="store alt" href="https://play.google.com/store/apps/details?id=com.fishermensbuddy.life"><small>Get it on</small><b>Google Play</b></a>
+    </div>
+    <p class="more"><a href="../marketing.html">See what the app does</a></p>
+  </main>
+</body>
+</html>
